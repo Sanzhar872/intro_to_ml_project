@@ -54,16 +54,16 @@ Although KNN (`k=7`) scored higher on the single 61-patient test split, **Logist
 | **Recall** | `0.9286` | — |
 | **F1-Score** | `0.8667` | `0.8130 ± 0.0186` |
 
-## Planned App & Deployment Structure
+## Repository Structure
 
-Following the course deployment guide, this repository will contain:
+Following the course deployment guide, this repository contains:
 
 - `app.py` — Streamlit web interface loading the saved pipeline (no retraining on startup) with user inputs and a **Predict** button
 - `model.joblib` — Serialized trained `scikit-learn` `Pipeline`
 - `requirements.txt` — Pinned Python dependencies (`streamlit`, `scikit-learn`, `pandas`, `joblib`) matching the training environment
 - `README.md` — Project overview and setup instructions
 
-### Running Locally (once app files are added)
+### Running Locally
 
 ```bash
 pip install -r requirements.txt
