@@ -6,7 +6,7 @@ Web application for predicting heart disease risk from routine clinical and exer
 
 ## Team 53
 
-- **Turkebay Madina** (`25B130706`)
+- **Turkebay Madina** (`24B130706`)
 - **Tazhenov Nurbek** (`24B030129`)
 - **Saparkhan Sanzhar** (`24B031998`)
 
