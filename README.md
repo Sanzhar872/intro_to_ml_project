@@ -2,7 +2,7 @@
 
 Web application for predicting heart disease risk from routine clinical and exercise-test measurements, built for the **Introduction to Machine Learning** final exam live demo.
 
-> **Live Demo:** _Coming soon (Streamlit Community Cloud)_
+> **Live Demo:** https://introtomlproject-nddsq7khq3bpqmmsnbpmuv.streamlit.app/
 
 ## Team 53
 
